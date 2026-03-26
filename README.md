@@ -1,10 +1,10 @@
 
 
-# ldllq
+# Boss Browser老大浏览器
 
 ## 介绍
 
-ldllq（老大浏览器）是一款基于 Qt 和 Chromium Embedded Framework (CEF) 构建的高性能网页浏览器，旨在为用户提供极速、流畅且高效的浏览体验。
+Boss Browser（老大浏览器）是一款基于 Qt 和 Chromium Embedded Framework (CEF) 构建的高性能网页浏览器，旨在为用户提供极速、流畅且高效的浏览体验。
 
 ## 软件架构
 
@@ -77,12 +77,7 @@ ldllq/
 └── main.cpp                # 程序入口
 ```
 
-## 参与贡献
 
-1. Fork 本仓库
-2. 新建 Feat_xxx 分支
-3. 提交代码
-4. 新建 Pull Request
 
 ## 开源协议
 
